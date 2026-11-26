@@ -166,6 +166,12 @@ html:not(.js) [data-view]:target { display: block; }
 .letter-body > .ln-num::first-letter { letter-spacing: 0; }
 .letter-body > .ln-break { margin-top: calc(var(--lh) * 2); }
 .letter-body > .ln-mark { line-height: inherit; color: var(--ink-soft); }
+.letter-body > .pp-title { letter-spacing: 0.06em; margin-top: calc(var(--lh) * 3); }
+.letter-body > .pp-title.pp-first { margin-top: 0; }
+.letter-body > .pp { text-align: justify; text-indent: 1.6em; hyphens: auto; -webkit-hyphens: auto; }
+.letter-body > .pp-head { margin-top: calc(var(--lh) * 2); }
+.letter-body > .pp-cont { margin-top: 0; }
+.letter-body .pp-initial { font-weight: 700; font-size: 1.3em; line-height: 0; }
 .letter-body .ret { display: inline-block; width: 1.05em; height: 0.95em; vertical-align: -0.12em; }
 .letter-body .ret svg { display: block; width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; }
 
@@ -940,6 +946,47 @@ body.view-arboretum .footer-inner { border-top: 0; padding-top: 0.6rem; }
      </template>
      ============================================================ -->
 <div id="published-letters" hidden>
+<template data-letter
+  data-slug="poems-from-stations"
+  data-title="Poems from Stations"
+  data-author="Isaac Oplanic"
+  data-category="poetry"
+  data-date="2026-11-25"
+  data-status="published">
+  <p class="ln-c pp-title pp-first">PRINCE</p>
+  <p class="pp pp-head"><span class="pp-initial">O</span>nce there was a young prince of light, who grew consumed by some inexpressible desire towards a distant and perpetual beauty. He spoke often to the townspeople of a life without repentance, free from the miserable legends and excuses of men, far away from all he had known. He searched for revolution in everything and in everyone. Wherever he went, an eternity followed, and heavens would destroy him.</p>
+  <p class="pp pp-cont">Even the nobles who were graced by his majesty were taken aback by his elegant ecstasy; for how could he deny himself? He whose joyful affliction was inherently beholden to secrets of a new music;—what torture it all was! How could one bear such unbearable perfection, believe in unbelievable beauty?</p>
+  <p class="ln-c pp-title">SACRIFICE</p>
+  <p class="pp pp-head">O promise! O fate! Found at last that faithful instinct which will not leave! Magnificent wonder! Illusion of tortures that push our sympathy, at last! Praise be for the first and final offering! And let them forgive us our humanity, as we forgive those their lack of. Willingly I gave myself to misfortune, to disorder, the sacred peril of hidden life and let every form of possession purge what was left of my mind. Like a child I believed only in the sun; that solemn promise of Fraternity, Revolution, Perfection, which once was hard to keep, that now burns violently,—no sooner than an eternity,—it burns, in black banners of ember.</p>
+  <p class="pp">No longer will we take heed of their warning. No longer will they need our repentance. Our burden will be beared in silence. For as it ends, so will it begin! The time of a very new and terrifying fate bound by a pure possession. No longer will we wait.</p>
+  <p class="pp">We already have a taste for the poison.</p>
+  <p class="ln-c pp-title">PALACES</p>
+  <p class="pp pp-head">The charm of revolt rattles in the glittering gorges and the skulls of linden bells resound on the winds of inexplicable vales. Behind the revolving abyss, Cupid bellows while immutable legends rise and rumble, float and recede. On the walkways above the sluices move the townspeople, veiled vestals, and tourists. Pendent rails adorned with Shangri-Lai’s flowers run from the orchards and to the outskirts of the town. A bed of bronze steps, enclosed by nature’s colonnades, unfolds an opus of indigo distributed in four zealous paths, each expressing the Helm of previous seasons. Upturned by the golden waterworks overflowing with the throngs of weary drachma, and the brass bridges of common pavilions, Opaline Palace illuminates the grand ornaments of its deluxe season. From the imperial path of the entrance height with chandeliers descending along the marble stairs, the Hungarian Painter’s “ascending” sky. Upstairs is the main ballroom, celebrated with a paradise of floating giants and other festive decorations, airs and sounds. A colossal space designed with chambers for limbs, where Troubadours of folk tales foretell of the exclusive Universe, and all the magic that one wishes to know, ballerinas and singers can only afford to listen. It’s said that the palace takes upwards of a month to explore! Later, on the belvedere, exiting one of the tens of thousands of chambers, I saw **** leaving food for iron stags in the woodyards of Uriel; and to the left the arrival of steamboats in ardor breaks.</p>
+  <p class="pp pp-cont">—The war of seasons must go on.</p>
+</template>
+<template data-letter
+  data-slug="more-poems-from-stations"
+  data-title="More Poems from Stations"
+  data-author="Isaac Oplanic"
+  data-category="poetry"
+  data-date="2026-11-25"
+  data-status="published">
+  <p class="ln-c pp-title pp-first">NYMPH</p>
+  <p class="pp pp-head">Sweet nymph! Resting with laurel eyes in lap, you lead a silent ballet of dreams. Your breasts bloom, you breathe softly,—and even then you begin to toss and turn, your face freckled with kisses, your long legs quiver;—and in your hair are yellow ribbons, in your heart a gentle indolence—and quietly you confide, perpetuate, and unravel in virgin flowers.</p>
+  <p class="ln-c pp-title">SKIES</p>
+  <p class="pp pp-head">On crystal fields,—through yellow thread, silver steps, and wings that rose from verdigris curtains, I find the lapis laying on a mold of gilded lace.</p>
+  <p class="pp pp-cont">Violet veils woven over white shadows, emerald silks, and scarlet cords, among fair angels of ember that lift up the stone.</p>
+  <p class="pp pp-cont">In the breath of the wind and the snow of the heavens, the stars and sky descend upon imperial palisades only to bring bright tidings full of love and grace.</p>
+  <p class="ln-c pp-title">EMPIRE</p>
+  <p class="pp pp-head">An ancient snow blows against the walls of the Celestial Empire;—(it will soon pass).</p>
+  <p class="pp pp-cont">From time to time, the toil of memories, rumors, and old forces, always within us, buried deep by desperate retreats.</p>
+  <p class="pp pp-cont">—Marches! Limbs! Black organs! Wounds of frost and fire;—</p>
+  <p class="pp pp-cont">An ancient snow blows against the walls of the Celestial Empire;</p>
+  <p class="pp pp-cont">—Ahead!</p>
+  <p class="pp pp-cont">In bitter air, in vile blood, in the rain of the assault of diamonds! Ahead!—Towards the murmur of earth’s purity;</p>
+  <p class="pp pp-cont">O world! O wind! O vision! Eternity! Voices and forms dying. Turmoil of ice, ember, and shade.—White cities that perish under rays of rushing violets.</p>
+  <p class="pp pp-cont">It will soon pass…</p>
+</template>
 <template data-letter
   data-slug="in-bangla"
   data-title="In বাংলা:"
